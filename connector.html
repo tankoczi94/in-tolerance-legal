@@ -37,7 +37,7 @@ new entries for you. It works on your own account only.</p>
 <ul>
   <li>An in-tolerance account (sign up in the iOS or Android app).</li>
   <li>You must be 18 or older.</li>
-  <li>Weekly insights and AI food description are available on accounts with an active subscription; see the table below.</li>
+  <li>An active in-tolerance subscription. The connector does not work on free accounts.</li>
 </ul>
 
 <h2>Connect</h2>
@@ -47,13 +47,13 @@ records) with the AI assistant you connect (Claude or ChatGPT), with your consen
 <a href="/privacy#ai-assistants">Privacy Policy</a>.</p>
 
 <ol>
-  <li>In Claude, open <strong>Settings &rarr; Connectors</strong> and add <strong>in-tolerance</strong>.</li>
+  <li>In Claude, open <a href="https://claude.ai/customize/connectors" rel="noopener">Connectors</a>, choose <strong>Add custom connector</strong> and enter the server URL below.</li>
   <li>Sign in to your in-tolerance account on the consent page (email or Google).</li>
   <li>Read the consent text, confirm you are 18+, tick the health-data consent box and approve.</li>
   <li>Claude can now use the tools below. Try: <em>&ldquo;What did I eat yesterday?&rdquo;</em></li>
 </ol>
 
-<p>Server URL (if Claude asks for it): <code>https://mcp.in-tolerance.app/mcp</code></p>
+<p>Server URL: <code>https://mcp.in-tolerance.app/mcp</code></p>
 
 <h2>What Claude can do</h2>
 
@@ -61,12 +61,12 @@ records) with the AI assistant you connect (Claude or ChatGPT), with your consen
   <thead><tr><th>Tool</th><th>What it does</th><th>Reads / writes</th></tr></thead>
   <tbody>
     <tr><td><code>search_food</code></td><td>Search food databases by name (allergens and calories where known)</td><td>Read</td></tr>
-    <tr><td><code>describe_food</code></td><td>Estimate ingredients and allergens of a food described in words (subscription)</td><td>Read</td></tr>
+    <tr><td><code>describe_food</code></td><td>Estimate ingredients and allergens of a food described in words</td><td>Read</td></tr>
     <tr><td><code>get_diary</code></td><td>Food entries for a date</td><td>Read</td></tr>
     <tr><td><code>get_nutrition_summary</code></td><td>Daily calorie and macro totals for a date range</td><td>Read</td></tr>
     <tr><td><code>get_symptoms</code></td><td>Symptom check-ins for a date range</td><td>Read</td></tr>
     <tr><td><code>get_pattern_alerts</code>, <code>get_discoveries</code></td><td>Patterns found in your own logs, with a confidence level</td><td>Read</td></tr>
-    <tr><td><code>get_insights</code></td><td>Your latest weekly insight (subscription)</td><td>Read</td></tr>
+    <tr><td><code>get_insights</code></td><td>Your latest weekly insight</td><td>Read</td></tr>
     <tr><td><code>list_allergens</code>, <code>list_symptom_types</code></td><td>Reference lists used when logging</td><td>Read</td></tr>
     <tr><td><code>list_children</code>, <code>get_child_reactions</code></td><td>Child profiles and reaction records, only if your account has a child</td><td>Read</td></tr>
     <tr><td><code>log_food</code>, <code>add_food</code></td><td>Add a food entry; create a private food that search did not find</td><td>Write</td></tr>
@@ -75,8 +75,7 @@ records) with the AI assistant you connect (Claude or ChatGPT), with your consen
   </tbody>
 </table>
 
-<p>Free accounts can use the connector with the last 7 days of data. Entries
-Claude creates are labelled &ldquo;via Assistant&rdquo; in the app.</p>
+<p>Entries Claude creates are labelled &ldquo;via Assistant&rdquo; in the app.</p>
 
 <h2>Your data and control</h2>
 
@@ -94,7 +93,8 @@ Claude creates are labelled &ldquo;via Assistant&rdquo; in the app.</p>
 
 <ul>
   <li><strong>&ldquo;Couldn&rsquo;t reach the MCP server&rdquo; or sign-in fails:</strong> remove the connector and add it again.</li>
-  <li><strong>A tool is missing:</strong> child tools appear only when your account has a child; <code>describe_food</code> and <code>get_insights</code> need an active subscription.</li>
+  <li><strong>A tool is missing:</strong> child tools appear only when your account has a child.</li>
+  <li><strong>Every request is refused:</strong> check that your subscription is active.</li>
   <li><strong>Still stuck:</strong> email <a href="mailto:support@in-tolerance.app">support@in-tolerance.app</a> with your account email and what happened.</li>
 </ul>
 
